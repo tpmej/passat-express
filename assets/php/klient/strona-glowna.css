@@ -1,0 +1,123 @@
+/* Domyślne zmienne (Jasny motyw) */
+:root { 
+    --primary: #000000; 
+    --accent: #28289e; 
+    --bg: #f8fafc; 
+    --text: #000000;
+    --text-muted: #475569;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+}
+
+/* Zmienne dla ciemnego motywu */
+body.dark-theme {
+    --primary: #000000;
+    --accent: #28289e;
+    --bg: #151516;
+    --text: #ffffff;
+    --text-muted: #94a3b8;
+    --surface: #151516;
+    --border: #334155;
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; 
+    background-color: var(--bg); 
+    color: var(--text); 
+    transition: background-color 0.3s, color 0.3s;
+}
+header { 
+    background-color: var(--primary); 
+    padding: 15px 0; 
+    color: white; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+.nav-container { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 20px; 
+}
+.logo { 
+    font-size: 24px; 
+    font-weight: bold; 
+    color: white; 
+    text-decoration: none; 
+}
+.logo span { 
+    color: var(--accent); 
+}
+nav {
+    display: flex;
+    align-items: center;
+}
+nav a { 
+    color: #cbd5e1; 
+    text-decoration: none; 
+    margin-left: 20px; 
+    font-weight: 500; 
+    transition: 0.3s; 
+}
+nav a:hover, nav a.active { 
+    color: var(--accent); 
+}
+
+/* Przycisk motywu w menu */
+#theme-toggle {
+    background: none;
+    border: 1px solid #475569;
+    color: #cbd5e1;
+    cursor: pointer;
+    padding: 5px 10px;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+#theme-toggle:hover {
+    color: white;
+    border-color: white;
+}
+
+/* Kwadratowe rogi dla głównego kontenera */
+.container { 
+    max-width: 1000px; 
+    margin: 60px auto; 
+    padding: 40px; 
+    background-color: var(--surface); 
+    box-shadow: 0 4px 15px rgba(114, 114, 114, 0.05); 
+    text-align: center; 
+    border-radius: 0; 
+    transition: background-color 0.3s;
+}
+
+.hero h2 { 
+    font-size: 2.5rem; 
+    color: var(--text); 
+    margin-bottom: 20px; 
+}
+.hero p { 
+    font-size: 1.1rem; 
+    color: var(--text-muted); 
+    line-height: 1.6; 
+    margin-bottom: 30px; 
+}
+
+/* Kwadratowe przyciski */
+.btn { 
+    display: inline-block; 
+    background: var(--accent); 
+    color: #000000; 
+    text-decoration: none; 
+    padding: 12px 25px; 
+    font-weight: bold; 
+    transition: 0.3s; 
+    font-size: 1.1rem; 
+    border-radius: 0; 
+}
+.btn:hover { 
+    background: var(--accent); 
+    color: white;
+}
