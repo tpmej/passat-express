@@ -21,10 +21,5 @@ session_start();
 
         <a href="./logowanie.php">Wyloguj: <?php echo htmlspecialchars($_SESSION['login'], ENT_QUOTES, 'UTF-8'); ?></a>
     </header>
-    <?php
-    echo "ID:    " . $_SESSION['id'] . "<br>";
-    echo "login: " . $_SESSION['login'] . "<br>";
-    echo "super: " . $_SESSION['super'] . "<br>";
-    ?>
 </body>
 </html>

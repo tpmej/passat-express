@@ -28,20 +28,27 @@ if (isset($_SESSION['zalogowano'])) {
     <title>PassatExpress - Logowanie</title>
 </head>
 <body>
-    <!--Formularz-->
-    <form action="../serwer/logowanie-serwer.php" method="post">
-        <p>Nazwa użytkownika:</p>
-        <input type="text" name="login" value="<?php echo htmlspecialchars($_SESSION['login'] ?? ''); ?>">
-        <p>Hasło:</p>
-        <input type="password" name="haslo">
-        <button type="submit">Wyślij</button>
-    </form>
-
+    <header>
+        PassatExpress — Dashboard
+    </header>
+    <!-- Box formularza -->
+    <div>
+        <!--Formularz-->
+        <form action="../serwer/logowanie-serwer.php" method="post">
+            <p>Nazwa użytkownika:</p>
+            <input type="text" name="login" value="<?php echo htmlspecialchars($_SESSION['login'] ?? ''); ?>">
+            <p>Hasło:</p>
+            <input type="password" name="haslo">
+            <button type="submit">Wyślij</button>
+        </form>
+    </div>
+    <div class=errorbox>
     <!--Wypisywanie błędu-->
-        <?php
+    <?php
     if ($blad === true) {
-        echo '<p>Zły login lub hasło</p>';
+        echo '<p class=error>Zły login lub hasło</p>';
     }
     ?>
+    </div>
 </body>
 </html>
