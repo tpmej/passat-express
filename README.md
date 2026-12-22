@@ -8,7 +8,7 @@ We wybranym folderze należy uruchomić poniższą komendę.
 git clone https://github.com/tpmej/passat-express
 ```
 ## Uruchamianie
-W katalogu do którego wcześniej pobraliśmy repozytorium, zależnie od systemu operacyjnego należy uruchomić następujące komendy.
+W katalogu do którego wcześniej pobraliśmy repozytorium, zależnie od systemu operacyjnego należy uruchomić następujące komendy. Wymagany jest php w systemie.
 ### Linux
 ```bash
 cd passat-express
