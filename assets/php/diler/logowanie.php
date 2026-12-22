@@ -42,13 +42,11 @@ if (isset($_SESSION['zalogowano'])) {
             <button type="submit">Wyślij</button>
         </form>
     </div>
-    <div class=errorbox>
-    <!--Wypisywanie błędu-->
+    <!--Wypisywanie błędu klasy: errorbox i error-->
     <?php
     if ($blad === true) {
-        echo '<p class=error>Zły login lub hasło</p>';
+        echo '<div class=errorbox><p class=error>Zły login lub hasło</p></div>';
     }
     ?>
-    </div>
 </body>
 </html>
